@@ -19,6 +19,7 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 == Changelog ==
 
 [ 開発環境 ] package.json の Volta 設定を削除し、Node.js のバージョン指定を .node-version に一本化
+[ 開発環境 ] 開発・CI で使う Node.js を 24.24.0 に更新
 
 0.2.8
 [ 仕様変更 ] レスポンシブの切り替え幅を 576px / 768px / 992px / 1200px に統一し、メディアクエリを range 構文に変更

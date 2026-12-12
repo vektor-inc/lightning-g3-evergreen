@@ -22,7 +22,7 @@
 	"devDependencies": {
 		"@wordpress/env": "^10.11.0",
 		"autoprefixer": "^10.4.4",
-		"cssnano": "^5.1.7",
+		"cssnano": "^10.1.1",
 		"grunt": "~1.4.1",
 		"grunt-wp-i18n": "~1.0.3",
 		"grunt-wp-readme-to-markdown": "~2.1.0",
